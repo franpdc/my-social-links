@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Gray700: hsl(0, 0%, 20%);
+    --Gray800: hsl(0, 0%, 12%);
+    --Gray900: hsl(0, 0%, 8%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outbox {
+    background-color: var(--Gray800);
+    width: fit-content;
+    height: fit-content;
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+
+.imagem {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+}
+
+.outbox img {
+    width: 5rem;
+    border-radius: 50%;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 1.6rem;
+    text-align: center;
+    color: var(--White);
+    margin-bottom: 0.25rem;
+}
+
+.city {
+    font-weight: 600;
+    margin-bottom: 1.75rem;
+    margin-top: 0.4rem;
+    text-align: center;
+    color: var(--Green);
+    font-size: 0.8rem;
+}
+
+.ocupation {
+    text-align: center;
+    font-size: 14px;
+    color: var(--White);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+}
+
+.links a {
+    background-color: var(--Gray700);
+    margin: 0;
+    margin-top: 1rem;
+    padding: 0.8rem 5.5rem;
+    text-align: center;
+    color: var(--White);
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 0.5rem;
+}
+
+.links a:hover {
+    background-color: var(--Green);
+    color: var(--Gray800);
+}
